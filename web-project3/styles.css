@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Englebert&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Irish+Grover&family=Lacquer&family=Love+Ya+Like+A+Sister&family=Short+Stack&family=Single+Day&family=Special+Elite&family=Sue+Ellen+Francisco&display=swap");
+
+* {
+  margin: 0;
+}
+
+body {
+  background-color: rgb(25, 92, 102);
+  font-family: "Englebert", cursive;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: rgb(21, 152, 154);
+  color: white;
+  font-family: "Love Ya Like A Sister", cursive;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  margin: 20px;
+  background-color: white;
+  gap: 20px;
+}
+
+caption {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+td {
+  padding: 10px;
+}
+
+img {
+  width: 100px;
+}
+
+.book-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: rgb(21, 152, 154);
+  color: white;
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(to right, rgb(167, 239, 167), white);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, rgb(255, 205, 205), white);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to right, rgb(255, 247, 175), white);
+}
+
+span {
+  display: inline-block;
+}
+
+span[class="status"],
+span[class^="rate"] {
+  height: 1.5em;
+  width: 7em;
+  padding: 2px 6px;
+}
+
+tr[class="read"] span[class="status"] {
+  border: 2px solid darkgreen;
+  border-radius: 10px;
+  background-image: linear-gradient(white, rgb(98, 235, 98));
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid rgb(204, 0, 51);
+  border-radius: 10px;
+  background-image: linear-gradient(white, rgb(255, 132, 132));
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 2px solid rgb(219, 176, 36);
+  border-radius: 10px;
+  background-image: linear-gradient(white, rgb(253, 255, 108));
+}
+
+span[class^="rate"] > span {
+  border: 1px solid black;
+  border-radius: 50%;
+  margin: 2px;
+  height: 14px;
+  width: 14px;
+  background-color: white;
+}
+
+span[class~="one"] :first-child {
+  background-image: linear-gradient(white, black);
+}
+
+span[class~="two"] :nth-child(-n + 2) {
+  background-image: linear-gradient(white, black);
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(white, black);
+}

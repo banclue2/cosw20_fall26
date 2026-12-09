@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Tailwind CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header><h1>Tailwind</h1></header>
+      <a class="nav-link" href="#What_is_it">What is it?</a>
+      <a class="nav-link" href="#CSS_Comparison">CSS Comparison</a>
+      <a class="nav-link" href="#Class_Naming">Class Naming</a>
+      <a class="nav-link" href="#Speed">Speed</a>
+      <a class="nav-link" href="#History">History</a>
+    </nav>
+    <main id="main-doc">
+      <img src="tailwind.jpeg" alt="Tailwind CSS logo" />
+      <section class="main-section" id="What_is_it">
+        <header><h2>What is it?</h2></header>
+        <p>
+          Tailwind CSS is a CSS framework that lets you style websites with
+          pre-made utility classes that you can add directly into your HTML
+          instead of just writing in the CSS.
+        </p>
+        <p>
+          It allows easy styling in the markup, dark mode styling, applying
+          screen-size prefix modifiers, etc.
+        </p>
+        <code></code>
+      </section>
+      <section class="main-section" id="CSS_Comparison">
+        <header><h2>CSS Comparison</h2></header>
+        <p>
+          With regular CSS, you write in separate stylesheets or with separate
+          CSS rules.
+        </p>
+        <p>
+          With Tailwind CSS, you write utility classes directly into the HTML.
+        </p>
+
+        <h3>Regular CSS</h3>
+        <pre><code>
+          .button {
+            background-color: blue;
+            color: white;
+          }
+      </code></pre>
+        <h3>Tailwind CSS</h3>
+        <pre><code>
+          class="bg-blue-500 text-white"</code></pre>
+      </section>
+      <section class="main-section" id="Class_Naming">
+        <header><h2>Class Naming</h2></header>
+        <p>
+          For class naming, regular CSS requires you to create and manage custom
+          CSS classes.
+        </p>
+        <p>Tailwind CSS lets you use predefined low-level utility classes.</p>
+
+        <h3>Regular CSS</h3>
+        <pre><code>
+      &lt;div class="card"&gt;
+          &lt;h2 class="card-title"&gt;Welcome!&lt;/h2&gt;
+          &lt;p class="card-description"&gt;Hello there!&lt;/p&gt;
+      &lt;/div&gt;</code></pre>
+
+        <h3>Tailwind CSS</h3>
+        <pre><code>
+      .card {
+          background-color: lightgray;
+          padding: 20px;
+      }
+      
+      .card-title {
+          font-size: 20px;
+          font-weight: bold;
+      }
+      
+      .card-description {
+          color: gray;
+      }</code></pre>
+      </section>
+      <section class="main-section" id="Speed">
+        <header><h2>Speed</h2></header>
+        <p>
+          Regular CSS can be a little slower to work with since using separate
+          stylesheets means you would have to switch around between the HTML and
+          the CSS.
+        </p>
+        <p>
+          Tailwind CSS can be faster with direct classes in the HTML and
+          pre-made utility classes.
+        </p>
+        <h3>Regular CSS</h3>
+        <pre><code>
+          .description {
+            color: red;
+            font-size: 24px;
+            text-align: center;
+          }
+        </code></pre>
+        <h3>Tailwind CSS</h3>
+        <pre><code>
+          &lt;p class="text-red-500 text-2xl text-center"&gt;
+          Hello World!&lt;/p&gt;</code></pre>
+      </section>
+      <section class="main-section" id="History">
+        <header><h2>History</h2></header>
+        <p>
+          Tailwind CSS was created by Adam Wathan and it was released to the
+          public in October 2017.
+        </p>
+        <p>
+          It was originally developed as a personal solution to maintaining
+          tedious CSS but Wathan realized the potential for it to help other
+          developers and released it publicly.
+        </p>
+        <h3>Tailwind Version Release Dates</h3>
+        <ul>
+          <li>2017 - Tailwind CSS</li>
+          <li>2019 - Tailwind CSS 1.0</li>
+          <li>2020 - Tailwind CSS 2.0</li>
+          <li>2021 - Tailwind CSS 3.0</li>
+          <li>2025 - Tailwind CSS 4.0</li>
+        </ul>
+      </section>
+      <footer class="footer">Rosana May - COSW 20 - Fall 2026</footer>
+    </main>
+  </body>
+</html>

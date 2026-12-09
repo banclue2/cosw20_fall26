@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Cake Order Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+    <h1 id="title">Cake Order Form</h1>
+    </header>
+    <main>
+      <img src="cake.jpg" alt="Red velvet cake.">
+    <p id="description">Fill out the form below to recieve your customized cake.</p>
+    <form id="survey-form" method="post" action="">
+      <p>
+      <label id="name-label" for="name">Name:</label>
+      <input id="name" placeholder="Enter your name" required></input>
+      </p>
+      <p>
+      <label id="email-label" for="email">Email:</label>
+      <input id="email" type="email" name="email" placeholder="Enter your email" required></input>
+      </p>
+      <p>
+      <label id="number-label" for="number">Age:</label>
+      <input id="number" type="number" placeholder="Enter your age" min=0 max=100></input>
+      </p>
+      <label for="dropdown">Size of cake:</label>
+      <select id="dropdown" name="size">
+        <option>1 layer</option>
+        <option>2 layers</option>
+        <option>3 layers</option>
+      </select>
+      <p>
+        Flavor of cake:
+      <input id="flavor1" type="radio" value="vanilla" name="flavor"/>
+      <label for="vanilla">Vanilla</label>
+      <input id="flavor2" type="radio" value="chocolate" name="flavor"/>
+      <label for="chocolate">Chocolate</label>
+      <input id="flavor3" type="radio" value="strawberry" name="flavor"/>
+      <label for="Strawberry">Strawberry</label>
+      </p>
+      <p>
+        Toppings for cake:
+      <input type="checkbox" id="toppings1" name="toppings1" value=sprinkles/>
+      <label for="toppings1">Sprinkles</label>
+      <input type="checkbox" id="toppings2" name="toppings2" value=strawberries/>
+      <label for="toppings2">Strawberries</label>
+      <input type="checkbox" id="toppings3" name="toppings3" value=chocolate-chips/>
+      <label for="toppings3">Chocolate chips</label>
+      </p>
+      <p>Anything else you want to mention about?<br>
+      <textarea></textarea>
+      </p>
+      <p>
+      <button id="submit" type="submit">Submit</button>
+      </p>
+    </form>
+    </main>
+    <footer>
+      <p>Rosana May. Sept 2026 COSW 20 Web Project 1</p>
+    </footer>
+  </body>
+</html>

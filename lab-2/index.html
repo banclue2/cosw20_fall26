@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paused | Neon Drift</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="screen">
+      <header class="pause-header">
+        <p class="game">Jumpy Jumper Ninja Fighter</p>
+        <h1>Paused</h1>
+      </header>
+      <div class="pause-body">
+        <nav class="menu" aria-label="Pause menu">
+          <ul>
+            <li><a href="#resume" aria-current="true">Resume</a></li>
+            <li><a href="#inventory">Inventory</a></li>
+            <li><a href="#map">Map</a></li>
+            <li><a href="#settings">Settings</a></li>
+            <li><a href="#quit">Quit to title</a></li>
+          </ul>
+        </nav>
+        <main>
+          <section id="resume" class="panel">
+            <h2>Resume</h2>
+            <p>You're on stage 3. Your health is at 23/100.</p>
+          </section>
+          <section id="inventory" class="panel">
+            <h2>Inventory</h2>
+            <table class="inventory">
+              <thead>
+                <tr>
+                  <th scope="col">Item</th>
+                  <th scope="col">Qty</th>
+                  <th scope="col">Effect</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ninja star</td>
+                  <td>48</td>
+                  <td>Does 20 damage against enemies</td>
+                </tr>
+                <tr>
+                  <td>Smoke bomb</td>
+                  <td>11</td>
+                  <td>Stuns enemies for 5 seconds</td>
+                </tr>
+                <tr>
+                  <td>Bandage</td>
+                  <td>8</td>
+                  <td>Restores 50 health</td>
+                </tr>
+                <tr>
+                  <td>Cookie</td>
+                  <td>99</td>
+                  <td>Restores 100 health</td>
+                </tr>
+                <tr>
+                  <td>Speed potion</td>
+                  <td>2</td>
+                  <td>Speed up for 20 seconds</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+          <section id="map" class="panel">
+            <h2>Map</h2>
+            <ol class="checkpoints">
+              <li>The Forest</li>
+              <li>Sky Boat</li>
+              <li>Underwater Kingdom</li>
+              <li>Lava Castle</li>
+              <li>Save Princess</li>
+            </ol>
+            <p>
+              First mini boss defeated. Go talk to the mermaid to get a reward.
+            </p>
+          </section>
+          <section id="settings" class="panel">
+            <h2>Settings</h2>
+            <form class="settings">
+              <div class="toggle">
+                <input type="checkbox" id="music" checked /><label for="music"
+                  >Music</label
+                >
+              </div>
+              <div class="toggle">
+                <input type="checkbox" id="vibration" /><label for="vibration"
+                  >Controller vibration</label
+                >
+              </div>
+              <div class="toggle">
+                <input type="checkbox" id="subtitles" checked /><label
+                  for="subtitles"
+                  >Subtitles</label
+                >
+              </div>
+              <div class="toggle">
+                <input type="checkbox" id="hardcore" disabled /><label
+                  for="hardcore"
+                  >Hardcore mode (finish the story to unlock)</label
+                >
+              </div>
+              <div class="field">
+                <label for="tag">Ninja name</label>
+                <input
+                  type="text"
+                  id="tag"
+                  required
+                  minlength="3"
+                  maxlength="12"
+                  placeholder="3–12 characters"
+                />
+                <p class="hint">Used to refer to your player character.</p>
+              </div>
+            </form>
+          </section>
+          <section id="quit" class="panel">
+            <h2>Quit to title?</h2>
+            <p>Unsaved progress on this stage will be lost.</p>
+            <div class="actions">
+              <a href="#resume" class="btn">Keep playing</a>
+              <button type="button" class="btn" disabled>Quit</button>
+            </div>
+          </section>
+        </main>
+      </div>
+      <footer class="pause-footer">
+        <p>
+          Stuck? Read the
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes"
+            >controls guide</a
+          >.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

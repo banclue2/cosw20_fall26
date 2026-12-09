@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Englebert&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Irish+Grover&family=Lacquer&family=Love+Ya+Like+A+Sister&family=Playpen+Sans:wght@100..800&family=Short+Stack&family=Single+Day&family=Special+Elite&family=Sue+Ellen+Francisco&display=swap");
+
+:root {
+  --background: #fff7ea;
+  --accent: #edc8a3;
+  --text: #3f2d27;
+}
+
+img {
+  max-width: 300px;
+  width: 100%;
+}
+
+#header-img {
+  max-width: 100px;
+  width: 100%;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: var(--accent);
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text);
+  margin: 5px;
+}
+
+body {
+  margin: 0;
+  font-family: "Short Stack", cursive;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+#features {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  margin: 50px;
+  padding-top: 90px;
+}
+
+#video {
+  max-width: 560px;
+  width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Love Ya Like A Sister", cursive;
+}
+
+footer {
+  background-color: var(--accent);
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 1024px) {
+  #header {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  body {
+    padding-top: 20px;
+  }
+
+  #nav-bar {
+    padding: 10px;
+  }
+}
