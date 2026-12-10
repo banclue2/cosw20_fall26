@@ -1,3 +1,78 @@
-* {
-  font-family: Arial;
+@import url("https://fonts.googleapis.com/css2?family=Englebert&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Irish+Grover&family=Lacquer&family=Love+Ya+Like+A+Sister&family=Playpen+Sans:wght@100..800&family=Short+Stack&family=Single+Day&family=Special+Elite&family=Sue+Ellen+Francisco&display=swap");
+
+header {
+  background-color: rgb(0, 0, 125);
+  color: white;
+  padding: 10px;
+}
+
+body {
+  margin: 0;
+  font-family: "Playpen Sans", cursive;
+}
+
+#about {
+  background-color: rgb(29, 96, 229);
+  color: white;
+  padding: 10px;
+}
+
+img {
+  max-width: 500px;
+  width: 100%;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  gap: 20px;
+}
+
+section:not(#about) {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  background-color: rgb(228, 0, 0);
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+a:hover {
+  background-color: rgb(158, 0, 0);
+}
+
+ul li {
+  width: 40%;
+  text-align: center;
+}
+
+footer {
+  background-color: rgb(0, 0, 125);
+  color: white;
+  padding: 5px;
+}
+
+@media (max-width: 600px) {
+  ul li {
+    width: 100%;
+  }
+
+  header {
+    text-align: center;
+  }
+
+  section {
+    text-align: center;
+  }
+  footer {
+    text-align: center;
+  }
 }
